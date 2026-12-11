@@ -16,6 +16,7 @@ metadata:
   version: "2.0.0"
   category: design
   tags: "website-cloning, frontend, visual-diff, design-tokens, playwright"
+  video: "https://media.terminalskills.io/videos/ts-clone-website.mp4"
 ---
 
 # Clone Website

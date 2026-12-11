@@ -11,6 +11,7 @@ metadata:
   category: design
   tags: "blender, animation, rigging, keyframes, armature"
   repository: https://projects.blender.org/blender/blender
+  video: "https://media.terminalskills.io/videos/ts-blender-animation.mp4"
 ---
 
 # Blender Animation
