@@ -16,6 +16,7 @@ metadata:
   repository: https://github.com/yt-dlp/yt-dlp
   category: content
   tags: "yt-dlp, youtube, download, audio, video"
+  video: "https://media.terminalskills.io/videos/ts-yt-dlp.mp4"
 ---
 
 # yt-dlp

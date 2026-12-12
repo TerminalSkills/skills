@@ -1,0 +1,54 @@
+{
+  "version": "1.1.0",
+  "skillHash": "sha256:98a5b3fad2b162c9efd2bedd0b1fe98655066fca2a534c521c3857c026a91019",
+  "scoredAt": "2026-11-06T23:43:53.554Z",
+  "backend": "ollama",
+  "model": "gpt-oss:20b-64k",
+  "quality": {
+    "score": 93,
+    "dimensions": {
+      "clarity": "PASS",
+      "completeness": "WEAK",
+      "conciseness": "PASS",
+      "actionability": "PASS",
+      "crossPlatform": "PASS",
+      "examples": "PASS"
+    },
+    "issues": [
+      {
+        "severity": "MEDIUM",
+        "category": "completeness",
+        "detail": "The instructions lack guidance for handling errors such as missing environment variables, Docker failures, or network issues."
+      }
+    ]
+  },
+  "security": {
+    "verdict": "SAFE",
+    "issues": []
+  },
+  "impact": {
+    "multiplier": 4.17,
+    "baselineAvg": 18,
+    "treatmentAvg": 75,
+    "scenarios": [
+      {
+        "name": "setup-docker-and-python-memory",
+        "baseline": 5,
+        "treatment": 75,
+        "rationale": "Response B meets the Docker and most Python requirements but uses the wrong bank_id, whereas Response A fails to meet any of the rubric criteria."
+      },
+      {
+        "name": "create-bank-with-mission-and-tag-filtering",
+        "baseline": 0,
+        "treatment": 50,
+        "rationale": "Response A partially meets the rubric but uses incorrect tags, while Response B does not use the required client API at all."
+      },
+      {
+        "name": "use-mcp-endpoint-with-client",
+        "baseline": 50,
+        "treatment": 100,
+        "rationale": "Response B fully satisfies the rubric, while Response A fails to provide the required endpoint and thus only partially meets the criteria."
+      }
+    ]
+  }
+}

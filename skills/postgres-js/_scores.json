@@ -1,0 +1,54 @@
+{
+  "version": "1.1.0",
+  "skillHash": "sha256:eb91ae10302fbcb2b9210bf428a094d9397de3d72e4330f8f4e192ea17277ebc",
+  "scoredAt": "2026-11-06T23:53:54.820Z",
+  "backend": "ollama",
+  "model": "gpt-oss:20b-64k",
+  "quality": {
+    "score": 93,
+    "dimensions": {
+      "clarity": "PASS",
+      "completeness": "PASS",
+      "conciseness": "PASS",
+      "actionability": "PASS",
+      "crossPlatform": "WEAK",
+      "examples": "PASS"
+    },
+    "issues": [
+      {
+        "severity": "MEDIUM",
+        "category": "crossPlatform",
+        "detail": "The skill assumes Node.js, Bun, or Deno environments, limiting its applicability to agents that can run JavaScript/TypeScript."
+      }
+    ]
+  },
+  "security": {
+    "verdict": "SAFE",
+    "issues": []
+  },
+  "impact": {
+    "multiplier": 8,
+    "baselineAvg": 3,
+    "treatmentAvg": 80,
+    "scenarios": [
+      {
+        "name": "dynamic-multi-row-insert",
+        "baseline": 0,
+        "treatment": 100,
+        "rationale": "Response B meets all rubric requirements, while Response A does not use the required syntax or returning clause."
+      },
+      {
+        "name": "transaction-with-savepoint",
+        "baseline": 10,
+        "treatment": 90,
+        "rationale": "Response B meets all rubric requirements with sql.begin, tx.savepoint, and outer commit logic, whereas Response A only uses raw SQL without sql.begin or tx.savepoint."
+      },
+      {
+        "name": "listen-notify-reconnect",
+        "baseline": 0,
+        "treatment": 50,
+        "rationale": "Response B meets most rubric items but lacks the required sql.notify example, whereas Response A fails to meet any rubric criteria."
+      }
+    ]
+  }
+}
