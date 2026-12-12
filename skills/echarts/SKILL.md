@@ -10,6 +10,7 @@ metadata:
   category: data-ai
   tags: "charts, interactive, canvas, dashboard, analytics"
   repository: https://github.com/apache/echarts
+  video: "https://media.terminalskills.io/videos/ts-echarts.mp4"
 ---
 # ECharts — Enterprise Data Visualization
 

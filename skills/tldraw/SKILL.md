@@ -15,6 +15,7 @@ metadata:
   category: development
   tags: "canvas, whiteboard, drawing, collaboration, react"
   repository: https://github.com/tldraw/tldraw
+  video: "https://media.terminalskills.io/videos/ts-tldraw.mp4"
 ---
 
 # tldraw — Infinite Canvas SDK
