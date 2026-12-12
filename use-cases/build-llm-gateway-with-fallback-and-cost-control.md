@@ -13,6 +13,7 @@ skills:
   - zod
   - ai-sdk
   - new-api
+  - bifrost
 category: data-ai
 tags:
   - llm-gateway
@@ -319,3 +320,4 @@ export async function recordSpend(teamId: string, costUsd: number): Promise<void
 - [redis](/skills/redis), [postgresql](/skills/postgresql) — rate limits, spend counters and usage records
 - [ai-sdk](/skills/ai-sdk) — the provider-facing client calls
 - [new-api](/skills/new-api) — a ready-made self-hosted gateway (channels with priority fallback, per-key quotas, usage logs) to choose instead of writing the gateway yourself
+- [bifrost](/skills/bifrost) — another ready-made gateway, in Go: provider fallbacks, virtual keys with team budgets and rate limits, semantic caching and an MCP gateway

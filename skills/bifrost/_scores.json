@@ -1,0 +1,54 @@
+{
+  "version": "1.0.0",
+  "skillHash": "sha256:2232f97d00600ab6fbb1998cc1adba6eb9954aa336bc2e13744b211048906812",
+  "scoredAt": "2026-12-12T11:47:14.725Z",
+  "backend": "ollama",
+  "model": "gpt-oss:20b-64k",
+  "quality": {
+    "score": 83,
+    "dimensions": {
+      "clarity": "PASS",
+      "completeness": "PASS",
+      "conciseness": "PASS",
+      "actionability": "PASS",
+      "crossPlatform": "FAIL",
+      "examples": "PASS"
+    },
+    "issues": [
+      {
+        "severity": "HIGH",
+        "category": "crossPlatform",
+        "detail": "The skill is vendor-locked to Bifrost, limiting its applicability to other AI agents."
+      }
+    ]
+  },
+  "security": {
+    "verdict": "SAFE",
+    "issues": []
+  },
+  "impact": {
+    "multiplier": 8.5,
+    "baselineAvg": 10,
+    "treatmentAvg": 85,
+    "scenarios": [
+      {
+        "name": "setup-openai-anthropic-fallback",
+        "baseline": 15,
+        "treatment": 55,
+        "rationale": "Response A includes the required config.json snippet and a chat completion request with fallbacks, but omits the two required curl commands; Response B lacks all required elements."
+      },
+      {
+        "name": "create-virtual-key-budget-rate-limit",
+        "baseline": 5,
+        "treatment": 100,
+        "rationale": "Response B fully satisfies the rubric, while Response A does not include the required API call or config changes."
+      },
+      {
+        "name": "enable-semantic-caching-redis",
+        "baseline": 10,
+        "treatment": 100,
+        "rationale": "Response A fully satisfies the rubric with correct JSON config, required fields, and a matching request example, while Response B uses a different format, omits required fields, and provides an incorrect endpoint and header name."
+      }
+    ]
+  }
+}

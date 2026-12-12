@@ -1421,6 +1421,19 @@
       ]
     },
     {
+      "name": "bifrost",
+      "slug": "bifrost",
+      "description": "Bifrost is an open-source, self-hosted AI gateway that puts 20+ LLM providers (OpenAI, Anthropic, AWS Bedrock, Google Vertex and Gemini, Azure, Mistral, Groq, Ollama, vLLM) behind one OpenAI-compatible API. Use when someone asks to \"set up an AI gateway\", \"Bifrost\", \"LLM proxy\", \"route between OpenAI and Anthropic\", \"LLM fallback\", \"virtual keys and budgets\", \"semantic cache for LLM calls\", \"MCP gateway\", or \"run Claude Code or Codex through a gateway\". Covers setup, providers, fallbacks, load balancing, virtual keys, caching, observability and MCP.",
+      "category": "data-ai",
+      "tags": [
+        "bifrost",
+        "ai-gateway",
+        "llm-proxy",
+        "mcp-gateway",
+        "multi-model"
+      ]
+    },
+    {
       "name": "bigcommerce",
       "slug": "bigcommerce",
       "description": "BigCommerce is a hosted e-commerce platform with REST and GraphQL APIs for headless storefronts. Use when a user asks to set up a large-scale online store, build a headless store with the Storefront GraphQL API or the Catalyst Next.js storefront, manage products and orders through the REST API, or migrate from Shopify to a more API-friendly platform.",
@@ -14980,5 +14993,5 @@
     "productivity",
     "research"
   ],
-  "updatedAt": "2026-12-12T11:24:36.834Z"
+  "updatedAt": "2026-12-12T11:47:30.633Z"
 }
