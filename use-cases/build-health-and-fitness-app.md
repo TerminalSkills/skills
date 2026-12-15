@@ -21,10 +21,10 @@ A Next.js (App Router) app with PostgreSQL. The **prisma** skill covers the data
 
 ### Step 1: Set up Prisma 7 and the schema
 
-Prisma 7 needs a driver adapter, a `prisma.config.ts` that holds the database URL, and the `prisma-client` generator with an explicit `output` folder. Check the installed versions with `npx prisma -v`.
+Prisma 7 needs a driver adapter, a `prisma.config.ts` that holds the database URL, and the `prisma-client` generator with an explicit `output` folder. Pin Prisma to major 7: the `latest` tag of the `prisma` CLI has moved to 8.0 release candidates, which no longer accept `init --datasource-provider` and do not match the 7.x client. Check the installed versions with `npx prisma -v`. In 7.10, `init` writes its config as `prisma7.config.ts`, and the CLI loads that file ahead of `prisma.config.ts`.
 
 ```bash
-npm install @prisma/client @prisma/adapter-pg pg @anthropic-ai/sdk zod && npm install -D prisma @types/pg
+npm install @prisma/client@7 @prisma/adapter-pg@7 pg @anthropic-ai/sdk zod && npm install -D prisma@7 @types/pg
 npx prisma init --datasource-provider postgresql
 ```
 
@@ -38,7 +38,7 @@ export default defineConfig({
 })
 ```
 
-Point `DATABASE_URL` at a database bound to `127.0.0.1` for development. Replace the generated schema with the model below, then run `npx prisma migrate dev --name init` (it also generates the client into `generated/prisma`; add that folder to `.gitignore`).
+Point `DATABASE_URL` at a database bound to `127.0.0.1` for development. Replace the generated schema with the model below, then run `npx prisma migrate dev --name init` and `npx prisma generate` (Prisma 7's `migrate dev` no longer generates the client; `generate` writes it into `generated/prisma`, so add that folder to `.gitignore`).
 
 ```prisma
 // prisma/schema.prisma

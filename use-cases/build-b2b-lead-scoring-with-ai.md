@@ -28,11 +28,11 @@ Use **anthropic-sdk** to score each lead against the ICP with a model that retur
 ### Step 1: Set up the schema (Prisma 7)
 
 ```bash
-npm install @prisma/client @prisma/adapter-pg pg dotenv @anthropic-ai/sdk
-npm install -D prisma typescript tsx @types/node @types/pg
+npm install @prisma/client@7 @prisma/adapter-pg@7 pg dotenv @anthropic-ai/sdk
+npm install -D prisma@7 typescript tsx @types/node @types/pg
 ```
 
-Prisma 7 changed three things compared with older tutorials: the generator is `prisma-client` with an explicit `output`, the connection URL lives in `prisma.config.ts` instead of the schema, and `PrismaClient` needs a driver adapter.
+Pin Prisma to major 7: the `latest` tag of the `prisma` CLI now points to an 8.0 release candidate, which has no `db push` or `generate` and does not match `@prisma/client` 7. Prisma 7 changed three things compared with older tutorials: the generator is `prisma-client` with an explicit `output`, the connection URL lives in `prisma.config.ts` instead of the schema, and `PrismaClient` needs a driver adapter.
 
 ```prisma
 generator client {

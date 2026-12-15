@@ -20,10 +20,12 @@ The team tried adding query-level caching with a simple in-memory Map, but it do
 Use **prisma** for type-safe database access and **redis** for a shared caching layer, session storage, and rate limiting. The architecture is straightforward: Prisma handles all database operations with full TypeScript types, Redis sits in front as a cache-aside layer for hot data, and a thin wrapper ensures cache invalidation happens automatically whenever Prisma writes to the database.
 
 ```bash
-npm install @prisma/client ioredis express
-npm install prisma typescript @types/express --save-dev
+npm install @prisma/client@6 ioredis express
+npm install prisma@6 typescript @types/express --save-dev
 npx prisma init
 ```
+
+This walkthrough uses Prisma 6 (the `prisma-client-js` generator and `url` in the schema), so pin both packages to major 6: the `latest` tag of the `prisma` CLI now points to an 8.0 release candidate, which has no `migrate dev`.
 
 ## Step-by-Step Walkthrough
 
