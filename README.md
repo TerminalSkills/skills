@@ -107,6 +107,7 @@ underlying skill ([seog](skills/seog/)) still installs on its own with
 | [monorepo-manager](skills/monorepo-manager/) | Development | Manage dependencies and workspaces in monorepos |
 | [data-validator](skills/data-validator/) | Data & AI | Validate data quality in CSV, JSON, and database exports |
 | [log-analyzer](skills/log-analyzer/) | DevOps | Analyze application logs to identify root causes and incident timelines |
+| [health-vietnam-medical-research](skills/health-vietnam-medical-research/) | Research | Query evidence-based medical guides, knowledge graphs, and clinical formulas via zero-auth MCP |
 
 ## Use Cases
 

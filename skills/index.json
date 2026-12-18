@@ -5644,6 +5644,19 @@
       ]
     },
     {
+      "name": "health-vietnam-medical-research",
+      "slug": "health-vietnam-medical-research",
+      "description": "Query evidence-based medical guides, specialty clinical hubs, disease-drug knowledge graphs, and non-diagnostic clinical equations (WHO Asia-Pacific BMI/TDEE, CKD-EPI 2021 eGFR, ADAG HbA1c) via Health Vietnam's zero-auth read-only Remote MCP server (https://healthvietnam.com/mcp). Use when a user asks about medical conditions, symptoms, drug mechanisms, red-flag screening, structured Southeast Asian clinical references across 8 languages, or verified health metric formulas.",
+      "category": "research",
+      "tags": [
+        "medical-research",
+        "clinical-calculators",
+        "knowledge-graph",
+        "healthcare",
+        "mcp"
+      ]
+    },
+    {
       "name": "helicone",
       "slug": "helicone",
       "description": "Helicone is an LLM observability platform and proxy that sits between your app and providers such as OpenAI and Anthropic, logging every request with cost, latency and user metadata, and adding caching, rate limits and retries through HTTP headers. Use when asked to \"add Helicone\", \"log LLM requests\", \"track LLM cost per user\", \"cache OpenAI responses\" or \"monitor my LLM calls\". Note: Helicone joined Mintlify in March 2026 and is in maintenance mode.",
@@ -14993,5 +15006,5 @@
     "productivity",
     "research"
   ],
-  "updatedAt": "2026-12-12T11:47:30.633Z"
+  "updatedAt": "2026-12-18T22:13:39.655Z"
 }
