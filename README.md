@@ -107,6 +107,7 @@ underlying skill ([seog](skills/seog/)) still installs on its own with
 | [monorepo-manager](skills/monorepo-manager/) | Development | Manage dependencies and workspaces in monorepos |
 | [data-validator](skills/data-validator/) | Data & AI | Validate data quality in CSV, JSON, and database exports |
 | [log-analyzer](skills/log-analyzer/) | DevOps | Analyze application logs to identify root causes and incident timelines |
+| [dependabot-fixer](skills/dependabot-fixer/) | Development | Read live Dependabot alerts, extract fixed versions, and propose language-agnostic fix plans including transitive dependencies |
 
 ## Use Cases
 
